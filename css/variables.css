@@ -1,0 +1,9 @@
+/* Paleta da Dra. Rebeca: roxo e lilás das artes */
+:root {
+  --brand: #6a4a9c; --brand-strong: #583d83; --brand-deep: #432e64; --gold: #e7dcf5; --accent: #a78bd6; --wine: #26193b; --wine-deep: #1a1029;
+  --bg-1: #faf9fd; --bg-2: #f2eff9; --bg-3: #e5def2; --bg-4: #583d83; --bg-5: #48326b; --bg-6: #432e64; --bg-7: #2d1f44;
+  --text: #231d2e; --text-muted: #564e63; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e2d9f1; --line: #e9e4f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
